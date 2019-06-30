@@ -1,1 +1,1 @@
-Custom Sidebar
+[HTML Canvas Unit testing](https://github.com/RodrigoMattosoSilveira/rms-sparklines/wiki/HTML-Canvas-Unit-testing)
